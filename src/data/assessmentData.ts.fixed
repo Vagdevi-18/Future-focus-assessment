@@ -1,0 +1,8 @@
+// Add the following to the hindiTranslations object in assessmentData.ts
+
+results: {
+  yourTraits: "आपकी विशेषताएँ",
+  yourTraitProfile: "आपका लक्षण प्रोफाइल",
+  careerMatches: "कैरियर मैच",
+  careerAdvice: "कैरियर सलाह"
+},
